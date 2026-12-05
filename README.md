@@ -4,21 +4,15 @@
 
 ### *a.k.a. Doki*
 
-<!-- 🦇 Save Bruce Wayne in the rain as batman.png (transparent bg) in repo root -->
-<img src="./batman.png" alt="Batman" width="340" />
-
 **Software Developer & Entrepreneur**
 
 > *"The greatest work of art is the life you choose to build."*
 
 <p>
-  <a href="https://www.youtube.com/@dogukan-cengiz"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/youtube.svg" width="32" height="32" alt="YouTube" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/dogukancengiz/"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/linkedin.svg" width="32" height="32" alt="LinkedIn" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/dogukancengizz"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/github.svg" width="32" height="32" alt="GitHub" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://dogukancengiz.com"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/googlechrome.svg" width="32" height="32" alt="Website" /></a>
+  <a href="https://www.youtube.com/@dogukan-cengiz"><img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.linkedin.com/in/dogukancengiz/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/dogukancengizz"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://dogukancengiz.com"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 </p>
 
 ---
@@ -26,23 +20,15 @@
 ### Languages
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/python.svg" width="40" height="40" alt="Python" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/javascript.svg" width="40" height="40" alt="JavaScript" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/typescript.svg" width="40" height="40" alt="TypeScript" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/openjdk.svg" width="40" height="40" alt="Java" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/csharp.svg" width="40" height="40" alt="C#" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/cplusplus.svg" width="40" height="40" alt="C++" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/lua.svg" width="40" height="40" alt="Lua" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/html5.svg" width="40" height="40" alt="HTML5" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/css.svg" width="40" height="40" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge" alt="Java" />
+  <img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge" alt="C#" />
+  <img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge" alt="C++" />
+  <img src="https://img.shields.io/badge/Lua-000000?style=for-the-badge" alt="Lua" />
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge" alt="CSS3" />
 </p>
 
 ---
@@ -50,25 +36,16 @@
 ### Tools & Technologies
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/git.svg" width="40" height="40" alt="Git" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/github.svg" width="40" height="40" alt="GitHub" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/docker.svg" width="40" height="40" alt="Docker" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/visualstudiocode.svg" width="40" height="40" alt="VS Code" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/linux.svg" width="40" height="40" alt="Linux" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/unrealengine.svg" width="40" height="40" alt="Unreal Engine" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/unity.svg" width="40" height="40" alt="Unity" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/godotengine.svg" width="40" height="40" alt="Godot" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/claude.svg" width="40" height="40" alt="Claude" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/openai.svg" width="40" height="40" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge" alt="Docker" />
+  <img src="https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge" alt="Linux" />
+  <img src="https://img.shields.io/badge/Unreal%20Engine-000000?style=for-the-badge" alt="Unreal Engine" />
+  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge" alt="Unity" />
+  <img src="https://img.shields.io/badge/Godot-000000?style=for-the-badge" alt="Godot" />
+  <img src="https://img.shields.io/badge/Claude-000000?style=for-the-badge" alt="Claude" />
+  <img src="https://img.shields.io/badge/ChatGPT-000000?style=for-the-badge" alt="ChatGPT" />
 </p>
 
 ---
