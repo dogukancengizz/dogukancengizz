@@ -1,68 +1,56 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f172a,70:1e3a8a,100:2563eb&height=230&section=header&text=Do%C4%9Fukan%20Cengiz&fontSize=52&fontColor=f8fafc&fontAlignY=38&desc=Software%20Developer%20%20%E2%97%86%20%20AI%20Enthusiast%20%20%E2%97%86%20%20Builder&descAlignY=63&descSize=15&descColor=93c5fd&animation=fadeIn" width="100%" />
+# Muhammed Doğukan Cengiz
 
-<p align="center">
-  <a href="https://dogukancengiz.com" target="_blank"><b>Website</b></a>
-  &nbsp;&nbsp;&#9672;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/dogukancengiz/" target="_blank"><b>LinkedIn</b></a>
-  &nbsp;&nbsp;&#9672;&nbsp;&nbsp;
-  <a href="https://github.com/dogukancengizz" target="_blank"><b>GitHub</b></a>
-</p>
+### *a.k.a. Doki*
 
-<p align="center">
-  <a href="mailto:contact@dogukancengiz.com"><code>contact@dogukancengiz.com</code></a>
-</p>
+<!-- 🦇 Bruce Wayne in the rain — save it as batman.png (transparent background) in the repo root -->
+<img src="./batman.png" alt="Batman" width="340" />
 
-</div>
+**Software Developer & Entrepreneur**
 
-<br/>
+> *"The greatest work of art is the life you choose to build."*
+
+[![YouTube](https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dogukan-cengiz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dogukancengiz/)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dogukancengizz)
+[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dogukancengiz.com)
 
 ---
 
-<div align="center">
+### Languages
 
-### `TECH STACK`
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-000000?style=for-the-badge&logo=lua&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white)
 
-<br/>
+### Tools & Technologies
 
-<sub><b>LANGUAGES & SYSTEMS</b></sub>
-<br/><br/>
-<img src="https://img.shields.io/badge/Rust-020617?style=for-the-badge&logo=rust&logoColor=60a5fa" />
-<img src="https://img.shields.io/badge/Python-020617?style=for-the-badge&logo=python&logoColor=60a5fa" />
-<img src="https://img.shields.io/badge/JavaScript-020617?style=for-the-badge&logo=javascript&logoColor=60a5fa" />
-<img src="https://img.shields.io/badge/TypeScript-020617?style=for-the-badge&logo=typescript&logoColor=60a5fa" />
-<img src="https://img.shields.io/badge/HTML5-020617?style=for-the-badge&logo=html5&logoColor=60a5fa" />
-<img src="https://img.shields.io/badge/CSS3-020617?style=for-the-badge&logo=css3&logoColor=60a5fa" />
-
-<br/><br/><br/>
-
-<sub><b>TOOLS & DOMAINS</b></sub>
-<br/><br/>
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-020617?style=for-the-badge&logo=openai&logoColor=60a5fa" />
-<img src="https://img.shields.io/badge/Chrome%20Extensions-020617?style=for-the-badge&logo=googlechrome&logoColor=60a5fa" />
-<img src="https://img.shields.io/badge/Desktop%20Apps-020617?style=for-the-badge&logo=electron&logoColor=60a5fa" />
-<img src="https://img.shields.io/badge/Git-020617?style=for-the-badge&logo=git&logoColor=60a5fa" />
-<img src="https://img.shields.io/badge/Linux-020617?style=for-the-badge&logo=linux&logoColor=60a5fa" />
-
-</div>
-
-<br/>
+![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-000000?style=for-the-badge&logo=unrealengine&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-000000?style=for-the-badge&logo=godotengine&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-000000?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai&logoColor=white)
 
 ---
 
-<div align="center">
+### Currently Learning
 
-<br/>
+*Everything I thought I knew.*
 
-<img src="https://komarev.com/ghpvc/?username=dogukancengizz&label=PROFILE%20VIEWS&color=1e3a8a&style=for-the-badge" alt="Profile Views" />
+---
 
-<br/><br/><br/>
-
-<sub><i>"The greatest work of art is the life you choose to build."</i></sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f172a,70:1e3a8a,100:2563eb&height=110&section=footer" width="100%" />
+📧 contact@dogukancengiz.com
 
 </div>
