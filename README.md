@@ -9,10 +9,10 @@
 > *"The greatest work of art is the life you choose to build."*
 
 <p>
-  <a href="https://www.youtube.com/@dogukan-cengiz"><img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://www.linkedin.com/in/dogukancengiz/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/dogukancengizz"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://dogukancengiz.com"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.youtube.com/@dogukan-cengiz"><img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge" alt="YouTube" /></a>
+  <a href="https://www.linkedin.com/in/dogukancengiz/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://github.com/dogukancengizz"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge" alt="GitHub" /></a>
+  <a href="https://dogukancengiz.com"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge" alt="Website" /></a>
 </p>
 
 ---
